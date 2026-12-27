@@ -17,7 +17,7 @@
 
 ## OpenSlop
 
-[OpenSlop](https://github.com/openslop/openslop) wires your favorite AI tools into one workflow, so you can chat your way from an idea to a finished video without jumping between ten tabs. You bring your AI accounts, OpenSlop brings the workflow.
+[OpenSlop](https://github.com/openslop/openslop) wires your favorite AI models and providers into one workflow, so you can chat your way from an idea to a finished video without jumping between ten tabs. You bring your AI accounts, OpenSlop brings the workflow.
 
 - **Bring your own keys** for Anthropic, OpenAI, ElevenLabs, Cartesia, fal.ai and Runware.
 - **Local mode** runs it on your own Mac, Windows or Linux computer. Your projects stay with you.
